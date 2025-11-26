@@ -1,0 +1,6 @@
+langchain 
+langgraph 
+faiss-cpu 
+streamlit 
+openai 
+tiktoken
